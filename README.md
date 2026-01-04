@@ -19,31 +19,6 @@ The system retrieves the most relevant document chunks from a vector database an
 
 ---
 
-## 🏗️ Project Architecture
-RAG/
-│
-├── data/ # Input documents
-├── faiss_store/ # FAISS index + metadata
-│
-├── notebook/ # Experimentation notebooks
-│
-├── src/
-│ ├── data_loader.py # Loads documents & PDFs
-│ ├── embedding.py # Text chunking & embeddings
-│ ├── vectorstore.py # FAISS wrapper
-│ ├── search.py # RAG search + summarization
-│ └── init.py
-│
-├── app.py # Main application entry
-├── main.py # Alternate runner
-├── requirements.txt
-├── .gitignore
-├── .env.example # Environment template
-└── README.md
-
-
----
-
 ## ⚙️ Tech Stack
 
 - **Python**
@@ -123,3 +98,4 @@ Multi-document metadata filters
 
 Karthik
 Computer Science Engineer | Backend | ML | RAG Systems
+
